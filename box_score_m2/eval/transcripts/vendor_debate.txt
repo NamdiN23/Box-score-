@@ -1,0 +1,13 @@
+Dana (Ops lead): Main topic today is the new laptop vendor. We have quotes from Northwind and Contoso.
+Raj (IT): Northwind is about 8% cheaper, but their warranty is only one year.
+Elena (Finance): Contoso includes three years of support, which matters for us.
+Dana (Ops lead): I lean toward Contoso, but I don't want to decide without the full numbers.
+Raj (IT): Agreed, we don't have the total cost over three years yet.
+Elena (Finance): I'll build a three-year cost comparison for both vendors by next Tuesday.
+Dana (Ops lead): Good. So no decision on the vendor today; we revisit it next week with Elena's numbers.
+Raj (IT): Should we also ask Northwind if they can extend the warranty?
+Dana (Ops lead): Yes. Raj, can you ask them?
+Raj (IT): Sure, I'll email Northwind about a longer warranty tomorrow.
+Dana (Ops lead): One more thing, the office move. We're moving the team to the third floor on June 2nd. That's confirmed with facilities.
+Elena (Finance): Great.
+Dana (Ops lead): Thanks everyone.

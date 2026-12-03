@@ -1,0 +1,9 @@
+Ben (Director): Agenda item one, the Q3 budget draft. Priya, can you put the first draft together?
+Priya (Analyst): I can, but I'm on vacation all of next week.
+Ben (Director): Hmm, that's a problem, the draft is due on the 15th.
+Marcus (Analyst): I can take it. I'll have the Q3 budget draft ready by the 15th.
+Ben (Director): Great, the budget draft is Marcus's then. Priya, you're off the hook.
+Priya (Analyst): Thanks. I'll hand Marcus last quarter's spreadsheet before I leave on Friday.
+Ben (Director): Item two. We agreed to cut the travel budget by 10% for Q3.
+Marcus (Analyst): Noted.
+Ben (Director): That's it, thanks.

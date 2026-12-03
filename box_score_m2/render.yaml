@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: box-score
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash
+      - key: MAX_RUNS_PER_DAY
+        value: "60"
+      - key: GOOGLE_API_KEY
+        sync: false

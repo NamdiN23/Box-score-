@@ -1,0 +1,14 @@
+Maya (PM): Morning everyone, quick standup for the mobile app launch.
+Leo (Engineering): The login bug is fixed and merged. Payments still crash on older Android phones.
+Maya (PM): That's the blocker. Leo, can you own the payments crash?
+Leo (Engineering): Yes, I'll have a fix ready for review by Wednesday.
+Priya (Design): The new onboarding screens are done. I still need final copy from marketing.
+Sam (Marketing): I'll send Priya the onboarding copy by end of day today.
+Maya (PM): Great. Next, launch date. Are we all good with Monday the 23rd?
+Leo (Engineering): If the payments fix lands Wednesday, Monday works for me.
+Sam (Marketing): Monday works.
+Maya (PM): Okay, we're launching Monday the 23rd. Decision made.
+Priya (Design): Should we also release on tablets at launch, or wait?
+Maya (PM): Good question. Let's not decide today; I want usage data first.
+Sam (Marketing): I'll draft the launch announcement and share it Friday.
+Maya (PM): Thanks all, that's it.

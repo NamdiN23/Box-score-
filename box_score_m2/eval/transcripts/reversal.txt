@@ -1,0 +1,9 @@
+Chris (Team lead): Let's settle the video tool for client calls. I propose we use Zoom.
+Fatima (Sales): Zoom is fine with me, most clients already have it.
+Chris (Team lead): Okay, sounds like Zoom then.
+Jonah (Security): Wait, before we lock that in. Our security review last month only approved Microsoft Teams for client data.
+Fatima (Sales): Oh, I didn't know that. Then we can't use Zoom for client calls.
+Chris (Team lead): Right, that changes things. Final answer: we use Microsoft Teams for all client calls, not Zoom.
+Jonah (Security): Thanks. I'll send everyone the Teams setup guide by Friday.
+Fatima (Sales): I'll let my clients know about the switch to Teams this week.
+Chris (Team lead): Perfect. That's all for today.
